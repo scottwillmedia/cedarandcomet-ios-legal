@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Release Notes for Jira Privacy Policy · Cedar &amp; Comet</title>
+<style>:root{color-scheme:light dark;--bg:#fbfbfd;--fg:#1c1c1e;--muted:#5b5b60;--card:#fff;--line:#e3e3e8;--accent:#0e7c86}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--muted:#a1a1a6;--card:#1c1c1e;--line:#2c2c2e;--accent:#4fc3cd}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:28px 20px 48px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}h2{font-size:21px;margin:30px 0 8px}p,li{margin:8px 0}
+a{color:var(--accent)}.muted{color:var(--muted)}.brand{font-weight:600;letter-spacing:.02em;color:var(--muted);font-size:14px;text-transform:uppercase}
+nav.top{font-size:15px;margin-bottom:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.card h2{margin-top:0}.note{border-left:4px solid var(--accent);padding:10px 14px;background:var(--card);border-radius:8px;margin:18px 0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="support.html">Release Notes for Jira Support</a></nav>
+<div class="brand">Cedar &amp; Comet</div>
+<h1>Release Notes for Jira Privacy Policy</h1>
+<p class="muted">Publisher: Cedar &amp; Comet · Release Notes for Jira v2.3.0 · Effective date: December 31, 2026</p>
+<h2>Summary</h2>
+<p>Release Notes for Jira runs entirely on Atlassian. The app stores no data and transfers no data outside Atlassian. It has no ads, analytics or tracking.</p>
+<h2>Who we are</h2>
+<p>Release Notes for Jira is published by Cedar &amp; Comet. Contact: <a href="mailto:cedarandcomet@agentmail.to">cedarandcomet@agentmail.to</a>.</p>
+<h2>What the app does</h2>
+<p>The app adds a Release Notes page to Jira Cloud projects. When a user chooses a fix version and selects <strong>Build release notes</strong>, it reads that project's versions and the issues in the chosen version, and formats them as release notes in Markdown, plain text, HTML or CSV.</p>
+<p>Changing the format updates the displayed notes in the browser using the data already retrieved. Changing the version or the <strong>Include unresolved issues</strong> setting after building automatically retrieves and displays the updated notes.</p>
+<h2>Data the app accesses</h2>
+<ul>
+<li>Project versions (name, release status, release date, description).</li>
+<li>Issues in the chosen version: issue key, summary, issue type and status.</li>
+<li>Context about the current request, such as the project and site URL, provided by Forge.</li>
+</ul>
+<p>The app reads this data as the current user, so it only sees what that user can already see in Jira. It cannot create, edit or delete Jira issues or versions.</p>
+<h2>Data the app stores</h2>
+<p>None. The app processes data temporarily in memory to display release notes. It does not use Forge storage, cookies, or persistent browser storage, and it does not save versions, issues, release notes or user details.</p>
+<h2>Data the app shares</h2>
+<p>None. The app makes no calls to servers outside Atlassian and declares no external egress permissions.</p>
+<h2>Copy, Download and feedback actions</h2>
+<p>The following actions happen only when the user chooses them:</p>
+<ul>
+<li><strong>Copy:</strong> Writes the generated release notes to the user's clipboard. The app does not read the existing contents of the clipboard.</li>
+<li><strong>Download:</strong> Creates a Markdown (.md), plain text (.txt), HTML (.html) or CSV (.csv) file locally in the user's browser and saves it to the user's device. No copy is uploaded to Cedar &amp; Comet.</li>
+<li><strong>Following an issue link:</strong> Opens the corresponding Jira issue, subject to the user's Jira permissions.</li>
+<li><strong>Feedback &amp; Suggestions:</strong> Opens the user's own email app with a message addressed to Cedar &amp; Comet. Nothing is sent unless the user sends the email. The app does not attach release notes or Jira data to that message.</li>
+</ul>
+<p>Once the user copies, downloads or shares release notes, the handling of those copies depends on the user's device and the apps or services they choose to use.</p>
+<h2>Personal data</h2>
+<p>Issue summaries and version details are written by your users and may contain personal data. The app shows them only to the user who generated the notes, inside Jira, unless that user chooses to export or share them. The app does not read user profiles.</p>
+<h2>Support emails</h2>
+<p>If you contact Cedar &amp; Comet by email, we receive your email address and the contents of your message. We and our email service providers use this information to respond to your request and maintain support correspondence. We do not sell it. Please do not include confidential Jira data, passwords or API tokens in support messages.</p>
+<h2>Data residency</h2>
+<p>The app is 100% Runs on Atlassian. It uses only Atlassian-hosted Forge services and stores no data, so all data processed by the app itself stays within Atlassian's cloud.</p>
+<h2>Retention and deletion</h2>
+<p>The temporary data used by the app is discarded when the page is closed or reloaded, apart from copies the user chose to create. There is no app data to request or delete from Cedar &amp; Comet, and uninstalling the app leaves no data stored by it. Users can delete downloaded files and clear their clipboard on their own devices.</p>
+<p>To ask a question about a support email, or to request access to, correction of or deletion of that email, contact us at the address below.</p>
+<h2>Security</h2>
+<p>The app uses Atlassian Forge's permission model with a single read-only scope (<code>read:jira-work</code>).</p>
+<h2>This website</h2>
+<p>This support and privacy website is hosted as static pages on GitHub Pages. It uses no cookies, analytics or tracking scripts. Like any web host, GitHub may process technical information such as IP addresses when pages are requested; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's Privacy Statement</a>. These pages are separate from the app.</p>
+<h2>Changes</h2>
+<p>We will post any changes to this page and update the effective date before changing how the app handles data.</p>
+<h2>Contact</h2>
+<p>Cedar &amp; Comet: <a href="mailto:cedarandcomet@agentmail.to">cedarandcomet@agentmail.to</a>. We aim to send a first response within 2 business days.</p>
+<footer>Cedar &amp; Comet · <a href="mailto:cedarandcomet@agentmail.to">cedarandcomet@agentmail.to</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Release Notes for Jira Support · Cedar &amp; Comet</title>
+<style>:root{color-scheme:light dark;--bg:#fbfbfd;--fg:#1c1c1e;--muted:#5b5b60;--card:#fff;--line:#e3e3e8;--accent:#0e7c86}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--muted:#a1a1a6;--card:#1c1c1e;--line:#2c2c2e;--accent:#4fc3cd}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:28px 20px 48px}h1{font-size:30px;line-height:1.2;margin:8px 0 4px}h2{font-size:21px;margin:30px 0 8px}p,li{margin:8px 0}
+a{color:var(--accent)}.muted{color:var(--muted)}.brand{font-weight:600;letter-spacing:.02em;color:var(--muted);font-size:14px;text-transform:uppercase}
+nav.top{font-size:15px;margin-bottom:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.card h2{margin-top:0}.note{border-left:4px solid var(--accent);padding:10px 14px;background:var(--card);border-radius:8px;margin:18px 0}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}</style>
+</head>
+<body>
+<main>
+<nav class="top"><a href="privacy.html">Release Notes for Jira Privacy Policy</a></nav>
+<div class="brand">Cedar &amp; Comet</div>
+<h1>Release Notes for Jira Support</h1>
+<p class="muted">Published by Cedar &amp; Comet · Release Notes for Jira v2.3.0 · Updated: December 31, 2026</p>
+<h2>Getting started</h2>
+<ol>
+<li>A Jira admin installs the app and grants the read-only <code>read:jira-work</code> permission.</li>
+<li>Open a Jira Cloud project and select <strong>Release Notes</strong> from the project navigation.</li>
+<li>Choose a <strong>Version</strong> and a <strong>Format</strong> (Markdown, Plain text, HTML or CSV). Optionally tick <strong>Include unresolved issues</strong>.</li>
+<li>Select <strong>Build release notes</strong>.</li>
+<li>Select <strong>Copy</strong> to copy the notes to your clipboard, or <strong>Download</strong> to save a local .md, .txt, .html or .csv file.</li>
+</ol>
+<p>After the first build, changing the format, version or <strong>Include unresolved issues</strong> setting updates the notes automatically. If you edit issues in Jira, select <strong>Build release notes</strong> again to retrieve the latest data.</p>
+<h2>Before you start</h2>
+<ul>
+<li>The project needs at least one version. Open <strong>Releases</strong> in the project navigation, or go to Project settings, then Releases.</li>
+<li>If you use Kanban and can't see Releases, choose <strong>Add to navigation</strong> in your space or project navigation and select <strong>Releases</strong>, or enable <strong>Releases</strong> under Space/Project settings, then <strong>Features</strong>. Reload the Release Notes page afterward.</li>
+<li>Issues appear in the notes when the version is set in their <strong>Fix versions</strong> field.</li>
+<li>By default, only issues in the Done status category are included.</li>
+</ul>
+<h2>FAQ</h2>
+<p><strong>Why does the app say "No versions yet"?</strong> The project may have no versions, or all of its versions may be archived. Archived versions are not listed. Create a version in Releases or ask a project admin to create one.</p>
+<p><strong>Why is Release Notes missing from my project?</strong> The app may not be installed, or you may need to open the additional navigation options for your project. Ask your Jira admin if you still can't find it.</p>
+<p><strong>Why are some issues missing?</strong> They may not have the version in Fix versions, they may not be in the Done status category, or you may not have permission to view them. If the version only has unresolved issues, tick <strong>Include unresolved issues</strong>.</p>
+<p><strong>What should I do if Copy or Download doesn't work?</strong> If your browser blocks automatic copying, select the text in the output box and copy it manually (Ctrl+C or Cmd+C). For downloads, check your browser's download settings or use Copy instead. Copy and Download are available when the current notes contain at least one issue.</p>
+<p><strong>Why does it say "Truncated at 1,000"?</strong> The app includes at most 1,000 issues per version. Split larger releases across separate versions.</p>
+<p><strong>Does the app store or send my data?</strong> No. The app is 100% Runs on Atlassian. It stores nothing and transfers no data outside Atlassian. Copy, Download and Feedback &amp; Suggestions act only when you choose them. See the <a href="privacy.html">privacy policy</a>.</p>
+<p><strong>Which permissions does it need?</strong> A single read-only permission, <code>read:jira-work</code>, used as the current user. The app cannot create, edit or delete Jira issues.</p>
+<h2>Contact and feedback</h2>
+<p>Email Cedar &amp; Comet at <a href="mailto:cedarandcomet@agentmail.to">cedarandcomet@agentmail.to</a>, or select <strong>Feedback &amp; Suggestions</strong> in the app to open an email draft. We aim to send a first response within 2 business days.</p>
+<p>To help us investigate, include your browser, the output format you selected and any error message. Please remove confidential information and never send passwords or API tokens.</p>
+<footer>Cedar &amp; Comet · <a href="mailto:cedarandcomet@agentmail.to">cedarandcomet@agentmail.to</a></footer>
+</main>
+</body>
+</html>
